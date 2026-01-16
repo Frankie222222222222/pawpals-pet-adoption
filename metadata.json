@@ -1,0 +1,9 @@
+
+{
+  "name": "Paws & Hearts",
+  "description": "A comprehensive pet adoption and community platform featuring pet discovery, adoption applications, and user stories.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
